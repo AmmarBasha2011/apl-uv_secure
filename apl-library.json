@@ -1,0 +1,20 @@
+{
+  "name": "uv_secure",
+  "package": "uv-secure",
+  "version": "1.0.0",
+  "title": "مكتبة uv_secure — مكتبة uv_secure للغة APL للغة APL",
+  "description": "مكتبة uv_secure للغة APL. كلمات عربية للغة APL تلف حزمة uv_secure.",
+  "entry": "uv_secure_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "uv-secure"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "uv_secure"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-uv_secure"
+}
