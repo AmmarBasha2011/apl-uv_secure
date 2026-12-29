@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة uv_secure للغة APL
 
 مكتبة uv_secure للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `uv_secure`.
